@@ -1,0 +1,16 @@
+{
+  "gitSyncId": "63da1136b8b46679d1911d96_647f8d690cd629545d130b71",
+  "id": "Websocket with Mutations_Utils",
+  "unpublishedCollection": {
+    "name": "Utils",
+    "pageId": "Websocket with Mutations",
+    "pluginId": "js-plugin",
+    "pluginType": "JS",
+    "variables": [
+      {
+        "name": "tickerStatus",
+        "value": "true"
+      }
+    ]
+  }
+}
