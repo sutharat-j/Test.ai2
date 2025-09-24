@@ -8,12 +8,22 @@
   "boxShadow": "{{appsmith.theme.boxShadow.appBoxShadow}}",
   "children": [
     {
+      "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
       "bottomRow": 1230,
+      "boxShadow": "{{appsmith.theme.boxShadow.appBoxShadow}}",
       "canExtend": false,
       "containerStyle": "none",
       "detachFromLayout": true,
       "displayName": "Canvas",
-      "dynamicBindingPathList": [],
+      "dynamicBindingPathList": [
+        {
+          "key": "borderRadius"
+        },
+        {
+          "key": "boxShadow"
+        }
+      ],
+      "dynamicTriggerPathList": [],
       "flexLayers": [],
       "hideCard": true,
       "isDeprecated": false,
